@@ -23,13 +23,13 @@
 建议从 jsDelivr 载入（本包约 9 MB）：
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 unpkg 等效：
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 或者 `npm install @free-fonts/kaiyuan-kai-sc` 后自行托管 `kaiyuan-kai-sc.css`
@@ -55,8 +55,8 @@ CSS 以 `unicode-range` 切片，浏览器只会下载页面实际用到的分�
 - **字集合并**：简中楷的正确简体字形 + UKai 的覆盖范围。UKai 的 CN face
   实际沿用台湾字形，因此只用来补缺，不覆盖简中楷已有的字形。
 - **破折号／省略号接续**：`——`、`……` 连用时不再断开，省略号六点间距均匀。
-- **标点纵向位置**：`、。，；：！？` 下移至基线以下，引号 `“”‘’` 上移，贴近
-  现代简体排版习惯。
+- **标点纵向位置**：`。，` 下移，`；：！？` 略为上移，引号 `“”‘’` 上移，
+  贴近现代简体排版习惯。
 - **垂直度量表**：`hhea`／`OS/2`／`vhea` 改写为统一比例，修复合并后行距
   翻倍的问题。
 - **`meta` 表**：声明 `dlng=zh-Hans`，`slng` 为实测覆盖的语言。
@@ -118,13 +118,13 @@ script) typeface for Simplified Chinese, generated from
 Loading from jsDelivr is recommended (the package is about 9 MB):
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 unpkg equivalent:
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 Or `npm install @free-fonts/kaiyuan-kai-sc` and self-host `kaiyuan-kai-sc.css`

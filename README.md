@@ -32,9 +32,9 @@
   按六等分点重新定位，连接后为一整条不间断的线、六个点间距均匀——仅移动了
   已有轮廓的位置，未重新绘制笔画。
 - **标点纵向位置**：简中楷将所有标点的墨迹留在字身格子内部、从不越过基线，
-  属于较旧式的排版惯例。参照系统楷体字形，将 `、。，；：！？` 下移至基线
-  以下、引号 `“”‘’` 上移至接近字面顶部，以贴近现代简体排版习惯。同样仅作
-  平移，未改动笔画本身。
+  属于较旧式的排版惯例。参照系统楷体中标点相对汉字的位置，将 `。，` 下移
+  （逗号探至基线以下）、`；：！？` 略为上移、引号 `“”‘’` 上移至接近字面
+  顶部，以贴近现代简体排版习惯。同样仅作平移，未改动笔画本身。
 - **`halt` 半宽标点压缩（新增特性）**：默认字形保持满格等宽（这才是中文字体
   应有的安全默认值），标点压缩改为可选的 OpenType `halt` 特性——Word 的"标点
   挤压"、InDesign 等支持该特性的排版软件开启后，标点会自动收窄并贴紧前后
@@ -96,13 +96,13 @@ webfont，由 free-fonts 项目于 2026 年合并生成——字形来自文鼎�
 通过 CDN 引用 npm 包 [`@free-fonts/kaiyuan-kai-sc`](https://www.npmjs.com/package/@free-fonts/kaiyuan-kai-sc)：
 
 ```html
-<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://unpkg.com/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 jsDelivr 等效：
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.2/kaiyuan-kai-sc.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@free-fonts/kaiyuan-kai-sc@0.0.3/kaiyuan-kai-sc.css">
 ```
 
 也可以把 `kaiyuan-kai-sc.css` 和 `fonts/` 放到自己的站点上，用相对路径引用：

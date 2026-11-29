@@ -350,9 +350,16 @@ def reposition_punctuation_y(font: TTFont) -> None:
     Kaiti SC (SinoType) reference. Vertical-only translation of the
     existing outline, same approach as narrow_quotes(): no new artwork.
 
-    dy values below are (reference glyph's vertical center) minus (our
-    glyph's vertical center), lifted directly from a bounds comparison
-    against Kaiti SC -- see doc/punctuation-placement.md.
+    dy values below come from a bounds comparison against Kaiti SC, taken
+    *relative to the Han glyphs*: (reference mark's vertical center minus
+    the reference font's mean Han center) minus the same for ours. Kaiti SC
+    draws its Han glyphs ~97 units lower in the em than 簡中楷 does (mean
+    ink box -122..728 vs -25..824 over the 3,000 most frequent characters,
+    at 1024 upm), so matching absolute y coordinates -- what v0.0.1/v0.0.2
+    did -- left every mark about a tenth of an em too low against the text.
+    Marks 簡中楷 draws as a matched pair (；：, ！？, the four quotes) share
+    one dy, the mean of their individual values, so they stay aligned with
+    each other. See doc/punctuation-placement.md.
     """
     glyf = font["glyf"]
     hmtx = font["hmtx"]
@@ -360,17 +367,17 @@ def reposition_punctuation_y(font: TTFont) -> None:
     cmap = font.getBestCmap()
 
     DY = {
-        0x3001: -98,   # 、
-        0x3002: -140,  # 。
-        0xFF0C: -248,  # ，
-        0xFF1B: +15,   # ；
-        0xFF1A: +38,   # ：
-        0xFF01: -48,   # ！
-        0xFF1F: -82,   # ？
-        0x201C: +110,  # “
-        0x201D: +117,  # ”
-        0x2018: +111,  # ‘
-        0x2019: +108,  # ’
+        0x3001: -4,    # 、
+        0x3002: -42,   # 。
+        0xFF0C: -152,  # ，
+        0xFF1B: +128,  # ；
+        0xFF1A: +128,  # ：
+        0xFF01: +40,   # ！
+        0xFF1F: +40,   # ？
+        0x201C: +224,  # “
+        0x201D: +224,  # ”
+        0x2018: +224,  # ‘
+        0x2019: +224,  # ’
     }
 
     for cp, dy in DY.items():
